@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Yosef Sewnet Portfolio
 
 This is a static React + TypeScript portfolio built with Vite.
@@ -47,3 +48,7 @@ npm run build
 ## Custom domain
 
 After the first deploy, you can attach your own domain from the Netlify site dashboard under **Domain management**.
+=======
+# my_website
+Personal website
+>>>>>>> d22ea97c804f9cd547b0c7a41089cf31e429a772
