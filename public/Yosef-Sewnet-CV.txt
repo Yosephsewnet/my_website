@@ -1,0 +1,31 @@
+Yosef Sewnet
+Software Engineering Student | Freelance Web Developer
+Email: yosiyas007@gmail.com
+
+PROFILE
+3rd-year software engineering student focused on frontend engineering, modern React interfaces,
+and product-style web experiences. I enjoy turning rough ideas into clean, structured, and visually
+confident websites or web apps that feel ready for real users.
+
+CORE STRENGTHS
+- React and TypeScript frontend development
+- Responsive UI implementation
+- Component-based architecture
+- Local-first product prototyping with localStorage
+- Portfolio and landing page redesign
+- Product-minded UI and UX thinking
+
+WHAT I BUILD
+- Personal portfolio websites
+- Business and service landing pages
+- SaaS-like frontend prototypes
+- Dashboard interfaces
+- Client-facing redesigns
+
+CURRENT FOCUS
+- Strengthening frontend engineering depth
+- Building unique portfolio-quality projects
+- Taking freelance work and internship opportunities
+
+CONTACT
+Email: yosiyas007@gmail.com

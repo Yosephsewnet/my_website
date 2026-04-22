@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.netlify/
+.vercel/
+.codex
+coverage/
+*.log
+.DS_Store
+.env
+.env.local
+.env.*.local
